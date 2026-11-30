@@ -34,6 +34,7 @@ Tous les documents du cours sont ici. Pour télécharger un fichier : cliquez de
 |---|---|---|---|
 | 1 | mar. 17 nov. | modéliser, méthode graphique, interpréter (Desmos) | [fiche](opti1/fiche-seance1.pdf), [diaporama](opti1/seance1-slides.pdf) |
 | 2 | ven. 20 nov. | le Solveur d'Excel, rapport de sensibilité (prix fictifs) | [fiche](opti2/fiche-seance2.pdf), [classeur](opti2/opti2.xlsx), **devoir noté : [votre fichier](opti2/devoir/)** (celui qui porte votre numéro étudiant) |
+| 3 | mar. 1er déc. | minimiser un coût, nombres entiers, messages du Solveur | [fiche](opti3/fiche-seance3.pdf), [classeur](opti3/opti3.xlsx), **examen blanc (non noté) : [votre fichier](opti3/examen-blanc/)** (celui qui porte votre numéro étudiant) |
 
 Outils : **Desmos** (séance 1, en ligne, rien à installer) : https://www.desmos.com/calculator. À partir de la séance 2 : le **Solveur d'Excel** (Excel installé sur l'ordinateur ; il n'existe pas dans Excel en ligne), ou à défaut **LibreOffice Calc** (gratuit : https://fr.libreoffice.org, menu Outils → Solveur).
 
